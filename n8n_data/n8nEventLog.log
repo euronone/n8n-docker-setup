@@ -1,0 +1,2 @@
+{"__type":"$$EventMessageAudit","id":"946663d5-32d7-43fe-89e4-4c8d04bc5252","ts":"2025-10-01T12:08:15.710+00:00","eventName":"n8n.audit.user.api.created","message":"n8n.audit.user.api.created","payload":{"userId":"4c5622b4-9001-4d76-88c7-3322ae7337c4","_email":"alltechcourses@gmail.com","_firstName":"sudhanshu","_lastName":"kumar","globalRole":"global:owner"}}
+{"__type":"$$EventMessageConfirm","confirm":"946663d5-32d7-43fe-89e4-4c8d04bc5252","ts":"2025-10-01T12:08:15.710+00:00","source":{"id":"0","name":"eventBus"}}
